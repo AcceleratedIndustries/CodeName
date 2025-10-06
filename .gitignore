@@ -1,0 +1,29 @@
+# Binary
+codename
+
+# Object files
+*.o
+*.obj
+
+# Build artifacts
+*.out
+*.exe
+*.app
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
